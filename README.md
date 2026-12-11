@@ -29,7 +29,7 @@ on first run (or during installation, when install scripts are allowed) and cach
     "sl:autotranslate": "simplelocalize auto-translate"
   },
   "simplelocalize": {
-    "cliVersion": "2.12.0"
+    "cliVersion": "2.13.0"
   }
 }
 ```
@@ -50,11 +50,11 @@ npx @simplelocalize/cli download
 
 The npm package version is independent of the SimpleLocalize CLI version. The CLI version is resolved in this order:
 
-1. `SIMPLELOCALIZE_CLI_VERSION` environment variable, e.g. `SIMPLELOCALIZE_CLI_VERSION=2.12.0 npx @simplelocalize/cli download`
+1. `SIMPLELOCALIZE_CLI_VERSION` environment variable, e.g. `SIMPLELOCALIZE_CLI_VERSION=2.13.0 npx @simplelocalize/cli download`
 2. `simplelocalize.cliVersion` in the nearest `package.json` that defines it (searched from the current directory upwards)
 3. the default CLI version bundled with the installed package (`cliVersion` in its `package.json`)
 
-Use a full version, e.g. `2.12.0`. See [CLI releases](https://github.com/simplelocalize/simplelocalize-cli/releases) for available versions.
+Use a full version, e.g. `2.13.0`. See [CLI releases](https://github.com/simplelocalize/simplelocalize-cli/releases) for available versions.
 We recommend pinning `simplelocalize.cliVersion` in your project, so every developer and CI run uses the same CLI.
 
 Other environment variables:
