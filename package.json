@@ -1,7 +1,7 @@
 {
   "name": "@simplelocalize/cli",
   "version": "3.1.0",
-  "cliVersion": "2.13.0",
+  "cliVersion": "2.13.1",
   "description": "SimpleLocalize CLI for NPM",
   "main": "index.cjs",
   "type": "module",

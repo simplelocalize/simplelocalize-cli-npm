@@ -40,7 +40,7 @@ const resolveCliVersion = (projectDir) => {
         : findPinnedVersion(projectDir) || { version: require('./package.json').cliVersion, source: 'default' };
 
     if (!isValidVersion(resolved.version)) {
-        throw new Error(`Invalid SimpleLocalize CLI version '${resolved.version}' (from ${resolved.source}), use a full version, e.g. 2.13.0`);
+        throw new Error(`Invalid SimpleLocalize CLI version '${resolved.version}' (from ${resolved.source}), use a full version, e.g. 2.13.1`);
     }
     return resolved.version;
 };
